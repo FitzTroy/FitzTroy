@@ -6,8 +6,9 @@
 
 I build practical web products and data-driven tools, from court bookings to career guidance.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-fitztroytobias.dev-000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://fitztroytobias.dev)
+[![Portfolio](https://img.shields.io/badge/Portfolio-fitztroytobias.dev-000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://fitztroytobias.dev/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Fitz_Troy_Tobias-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fitz-troy-tobias/)
+[![Email](https://img.shields.io/badge/Email-fitztroyrtobias%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fitztroyrtobias@gmail.com)
 
 </div>
 
@@ -79,4 +80,4 @@ I build practical web products and data-driven tools, from court bookings to car
 
 - 🔭 Building **Bus Zanorte** and collecting real trip data for an arrival-time model
 - 🛵 Starting **Hatid-Sundo**, a motorcycle booking app
-- 🤝 Open to **internships and collaborations**. Reach me through my [portfolio](https://fitztroytobias.dev) or [LinkedIn](https://www.linkedin.com/in/fitz-troy-tobias/)
+- 🤝 Open to **internships and collaborations**. Reach me at **[fitztroyrtobias@gmail.com](mailto:fitztroyrtobias@gmail.com)**, through my [portfolio](https://fitztroytobias.dev/), or on [LinkedIn](https://www.linkedin.com/in/fitz-troy-tobias/)
