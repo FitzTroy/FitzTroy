@@ -40,6 +40,24 @@ I build practical web products and data-driven tools, from court bookings to car
 
 ---
 
+## 🤖 How I Build with AI
+
+I use AI coding agents as everyday pair-programmers. I set the architecture, constraints and review bar; the agents help me ship faster. You can see this in my commit history:
+
+| Tool | How I use it | Where to see it |
+|---|---|---|
+| ![Claude](https://img.shields.io/badge/Claude_Code-D97757?logo=claude&logoColor=white) | Multi-file features, refactors, documentation and code review | Bus Zanorte: most commits are co-authored with Claude |
+| ![Codex](https://img.shields.io/badge/OpenAI_Codex-412991?logo=openai&logoColor=white) | Building features phase by phase, database migrations and UI | Lucky 9: most commits were written with Codex |
+| ![ChatGPT](https://img.shields.io/badge/ChatGPT-74AA9C?logo=openai&logoColor=white) | Research, brainstorming, debugging and learning new concepts | Day-to-day work |
+
+**How I work with agents:**
+- 📋 **Clear instructions:** every repo has an [`AGENTS.md`](https://github.com/FitzTroy/jobpath/blob/main/AGENTS.md) and a `CLAUDE.md` covering the architecture, commands, rules that must not break, and secrets handling.
+- 🧱 **Guardrails before speed:** the database enforces business rules, migrations are never edited after they're applied, and secrets stay server-side.
+- ✅ **Verify, don't trust:** type checks, tests, simulators and manual testing before anything ships.
+- 🧭 **Honest results:** for example, JobPath's 98.5% accuracy is clearly labelled as a synthetic-profile result.
+
+---
+
 ## 🛠️ Tech Stack
 
 **Languages**
